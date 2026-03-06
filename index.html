@@ -1,0 +1,1485 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>M.A.M College of Engineering,</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="./imges/logo.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Jost:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: M.A.M College Of Engineering
+  * Template URL: https://bootstrapmade.com/arsha-free-bootstrap-html-template-corporate/
+  * Updated: Feb 22 2025 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.webp" alt=""> -->
+        <!-- <h1 class="sitename">M.A.M</h1> -->
+        <img src="imges/hader.jpeg" alt="">
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li class="dropdown"><a href="#"><span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="#">Dropdown 1</a></li>
+              <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i
+                    class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul>
+                  <li><a href="#">Deep Dropdown 1</a></li>
+                  <li><a href="#">Deep Dropdown 2</a></li>
+                  <li><a href="#">Deep Dropdown 3</a></li>
+                  <li><a href="#">Deep Dropdown 4</a></li>
+                  <li><a href="#">Deep Dropdown 5</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Dropdown 2</a></li>
+              <li><a href="#">Dropdown 3</a></li>
+              <li><a href="#">Dropdown 4</a></li>
+            </ul>
+          </li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted" href="#about">Get Started</a>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-6 order-2 order-lg-1 d-flex flex-column justify-content-center" data-aos="zoom-out">
+            <h1>Better Solutions For Your Future</h1>
+            <p>A large, beautiful academic building</p>
+            <p>Green gardens and walkways</p>
+            <p>Clear blue sky and open space</p>
+            <p>A well-maintained, colorful campus atmosphere</p>
+            <div class="d-flex">
+              <a href="#about" class="btn-get-started">Get Started</a>
+              <a href="https://youtu.be/TL79DHdzuMw?si=xHR-IzQvmDLrmam-"
+                class="glightbox btn-watch-video d-flex align-items-center"><i class="bi bi-play-circle"></i><span>Watch
+                  Video</span></a>
+            </div>
+          </div>
+          <div class="col-lg-6 order-1 order-lg-2 hero-img" data-aos="zoom-out" data-aos-delay="200">
+            <img src="./imges/img3.jpeg" class="img-fluid animated" width="100%" alt="">
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- Clients Section -->
+    <section id="clients" class="clients section light-background">
+
+      <div class="container" data-aos="zoom-in">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              },
+              "breakpoints": {
+                "320": {
+                  "slidesPerView": 2,
+                  "spaceBetween": 40
+                },
+                "480": {
+                  "slidesPerView": 3,
+                  "spaceBetween": 60
+                },
+                "640": {
+                  "slidesPerView": 4,
+                  "spaceBetween": 80
+                },
+                "992": {
+                  "slidesPerView": 5,
+                  "spaceBetween": 120
+                },
+                "1200": {
+                  "slidesPerView": 6,
+                  "spaceBetween": 120
+                }
+              }
+            }
+          </script>
+          <div class="swiper-wrapper align-items-center">
+            <div class="swiper-slide"><img src="imges/omega-logo.svg" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="imges/Knacktech-logo.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="imges/Oracle-Academy.jpg" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="imges/qspiders_logo.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="imges/RH_Academy.jpg" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="imges/tap-logo.svg" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="imges/tvs-lucas-logo.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="imges/ZF_logo.svg" class="img-fluid" alt=""></div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Clients Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>About Us</h2>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-6 content" data-aos="fade-up" data-aos-delay="100">
+            <p>
+              M.A.M. College of Engineering, Tiruchirappalli is approved by the AICTE, New Delhi, and affiliated to Anna
+              University, Chennai. The college is an ISO 9001-2008 certified institution and offers 14 Under Graduate
+              and 7 Post Graduate programmes in the domains of Engineering, Management, and Computer Applications. All
+              departments have been recognized as Research Centres by Anna University, Chennai and the Institute has the
+              facility for pursuing doctoral work in the same...
+            </p>
+            <ul>
+              <li><i class="bi bi-check2-circle"></i> <span>To Develop a World Class Engineering Institution Producing
+                  Competent Professionals..</span></li>
+              <li><i class="bi bi-check2-circle"></i> <span>To Blend Rigorous Academics With Innovative Approaches Under
+                  A Sustainable Ambience To Produce Competent Professionals..</span></li>
+              <li><i class="bi bi-check2-circle"></i> <span>Team CDP surges ahead in offering tailor-made Career
+                  development and Training interventions adapted to the needs of the student community of MAM.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <p>Yes, it is a solid choice for engineering education in Tamil Nadu, especially for students who want a
+              private college with good infrastructure, a range of courses, and a decent placement record.</p>
+
+            <p> Its especially attractive if you want a minority institution (if relevant), or want to study in
+              Tiruchirappalli</p>
+
+            <p>But as with any college, you should compare with other colleges (in terms of fees, courses, placement,
+              and
+              accreditation) before deciding.</p>
+            <a href="#" class="read-more"><span>Read More</span><i class="bi bi-arrow-right"></i></a>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Why Us Section -->
+    <section id="why-us" class="section why-us light-background" data-builder="section">
+
+      <div class="container-fluid">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-7 d-flex flex-column justify-content-center order-2 order-lg-1">
+
+            <div class="content px-xl-5" data-aos="fade-up" data-aos-delay="100">
+              <h3><span>“Technology Towards Peace & Prosperity”</span><strong>Recognized Research Centres,Facilities for
+                  PhD programs in multiple departments </strong></h3>
+              <p>
+                Career Development & Placement Cell (CDP),Average Package: ~₹5 LPA,Highest Package: ~₹10 LPA,Highest
+                Package: ~₹10 LPA </p>
+            </div>
+
+            <div class="faq-container px-xl-5" data-aos="fade-up" data-aos-delay="200">
+
+              <div class="faq-item faq-active">
+
+                <h3><span>01</span> When was M.A.M College of Engineering (MAMCE) established?</h3>
+                <div class="faq-content">
+                  <p>M.A.M College of Engineering was founded on 10 February 1999 MAMCE is affiliated to Anna
+                    University, Chennai Yes, it is approved by AICTE (All India Council for Technical Education) MAMCE
+                    offers 11 UG programs and 7 PG programs...</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3><span>02</span> Who founded MAMCE / who is the chairman?</h3>
+                <div class="faq-content">
+                  <p>The college is patronized by Maluk Educational Health and Charitable Trust, and the founder is
+                    Alhaj M. Abdul Majedu According to their placement page, the average package is around ₹ 5 LPA, and
+                    the highest is up to ₹ 10 LPA.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3><span>03</span>What postgraduate (M.E) courses are available at MAMCE?</h3>
+                <div class="faq-content">
+                  <p>Some PG courses: M.E in Environmental Engineering, Power Electronics & Drives, Manufacturing
+                    Engineering; also MBA and MCA MAMCE has a Career Development / Placement (CDP) cell, strong
+                    industry-institute linkages, and active learning with industry collaborations...</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+            </div>
+
+          </div>
+
+          <div class="col-lg-5 order-1 order-lg-2 why-us-img">
+            <img src="imges/home. img.webp" class="img-fluid" alt="" data-aos="zoom-in" data-aos-delay="100">
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Why Us Section -->
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row">
+
+          <div class="col-lg-6 d-flex align-items-center">
+            <img src="imges/Sports.jpg" class="img-fluid" alt="">
+          </div>
+
+          <div class="col-lg-6 pt-4 pt-lg-0 content">
+
+            <h3>Build industry-connected skill development</h3>
+            <p class="fst-italic">M.A.M. College of Engineering, Extra Curiculam Activity Sports </p>
+
+            <div class="skills-content skills-animation">
+
+              <div class="progress">
+                <span class="skill"><span>Volley Ball</span> <i class="val">100%</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0"
+                    aria-valuemax="100"></div>
+                </div>
+              </div><!-- End Skills Item -->
+
+              <div class="progress">
+                <span class="skill"><span>Foot Ball</span> <i class="val">90%</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                  </div>
+                </div>
+              </div><!-- End Skills Item -->
+
+              <div class="progress">
+                <span class="skill"><span>Hockey</span> <i class="val">75%</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                  </div>
+                </div>
+              </div><!-- End Skills Item -->
+
+              <div class="progress">
+                <span class="skill"><span>Cricket</span> <i class="val">80%</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" role="progressbar" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100">
+                  </div>
+                </div>
+              </div><!-- End Skills Item -->
+
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Skills Section -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Services</h2>
+        <p>Our Facilities</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item position-relative">
+              <div class="icon"><i class="bi bi-bus-front-fill"></i></i></div>
+              <h4><a href="" class="stretched-link">Explain bus TRANSPORT FACILITY</a></h4>
+              <p>speaker system,Explain bus light system,Explain speaker-light wiring/circuit,Translate your sentence
+                more clearly,Passengers hear the announcement,LED lights are now common because they use less power and
+                last longer.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item position-relative">
+              <div class="icon"><i class="bi bi-book"></i></i></div>
+              <h4><a href="" class="stretched-link">LIBRARY & INFORMATION CENTER</a></h4>
+              <p>It combines the traditional role of a library with modern information technology. Encourages reading
+                habit,Supports education and research,Provides reliable information,Reduces misinformation,Offers free
+                or affordable learning resources..</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item position-relative">
+              <div class="icon"><i class="bi bi-controller"></i></i></div>
+              <h4><a href="" class="stretched-link">SPORTS And Activity</a></h4>
+              <p>
+                1. Football
+                <br>
+                2. Basketball
+                <br>
+                3. Volleyball
+                <br>
+                4. Swimming
+                <br>
+                5. Badminton
+                <br>
+                6. Hockey
+                <br>
+                7. kabbadi
+                <br>
+                8. Tennis
+                <br>
+                9. Athletic
+                <br>
+                10. Cricket
+
+              </p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="400">
+            <div class="service-item position-relative">
+              <div class="icon"><i class="bi bi-easel"></i></div>
+              <h4><a href="" class="stretched-link"></a>SEMINAR HALL</h4>
+              <p>Audio-Visual Equipment: Includes projectors, microphones, speakers, screens, and sometimes
+                video-conferencing tools..
+                <br>
+                1.Educational seminars
+                <br>
+                2.Guest lectures
+                <br>
+                3.Training sessions
+                <br>
+                4.Conferences
+                <br>
+                5.Cultural or official meetings
+              </p>
+            </div>
+          </div><!-- End Service Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Services Section -->
+
+    <!-- Work Process Section -->
+    <section id="work-process" class="work-process section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>About Tha Campus</h2>
+        <p>A campus is the entire area of a school, college, or university that includes all the buildings and
+          facilities. It usually has classrooms, libraries, laboratories, hostels, playgrounds, seminar halls, offices,
+          and gardens. A campus provides a safe and organized environment where students learn, study, and take part in
+          different academic and cultural activities...</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-5">
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="steps-item">
+              <div class="steps-image">
+                <img src="imges/administration.jpg" alt="Step 1" class="img-fluid" loading="lazy">
+              </div>
+              <div class="steps-content">
+                <div class="steps-number">01</div>
+                <h3>EXECUTIVE CHAIRMAN</h3>
+                <h3>Dr.M.A.MOHAMED NIZAM</h3>
+                <p>Dr. M.A. Mohamed Nizam is a distinguished educationist and visionary leader with a deep commitment to
+                  nurturing future generations through inclusive and quality education. He holds an academic foundation
+                  in Business Administration, along with a Doctoral Degree and Post-Doctoral Fellowship...</p>
+                <div class="steps-features">
+                  <div class="feature-item">
+                    <i class="bi bi-check-circle"></i>
+                    <span>decision-making power</span>
+                  </div>
+                  <div class="feature-item">
+                    <i class="bi bi-check-circle"></i>
+                    <span>works effectively for its growth</span>
+                  </div>
+                  <div class="feature-item">
+                    <i class="bi bi-check-circle"></i>
+                    <span>They guide the CEO and management</span>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Steps Item -->
+          </div>
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="steps-item">
+              <div class="steps-image">
+                <img src="imges/campus.jpg" alt="Step 2" class="img-fluid" loading="lazy">
+              </div>
+              <div class="steps-content">
+                <div class="steps-number">02</div>
+                <h3> Description of the Campus </h3>
+                <p>The campus shown in the image is spacious and well-planned, with a large U-shaped main building
+                  surrounded by greenery. It includes multiple academic blocks, wide open areas, and neatly arranged
+                  pathways. Several buses are parked near the entrance, indicating good transportation facilities. The
+                  peaceful environment and organized layout make the campus look ideal for learning and student
+                  activities.</p>
+                <div class="steps-features">
+                  <div class="feature-item">
+                    <i class="bi bi-check-circle"></i>
+                    <span>The campus has a large</span>
+                  </div>
+                  <div class="feature-item">
+                    <i class="bi bi-check-circle"></i>
+                    <span>likely used for classrooms or administrative purposes</span>
+                  </div>
+                  <div class="feature-item">
+                    <i class="bi bi-check-circle"></i>
+                    <span>The campus includes multiple blocks spread over a wide area</span>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Steps Item -->
+          </div>
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="400">
+            <div class="steps-item">
+              <div class="steps-image">
+                <img src="imges/courses.jpg" alt="Step 3" class="img-fluid" loading="lazy">
+              </div>
+              <div class="steps-content">
+                <div class="steps-number">03</div>
+                <h3>different tyof &amp;Courses </h3>
+                <p>The campus offers a wide range of courses designed to support different fields of study. Students can
+                  choose from various programs in engineering, science, technology, management, and other professional
+                  areas. Each course is supported by well-equipped classrooms, labs, and experienced faculty to ensure
+                  quality learning and skill development...</p>
+                <div class="steps-features">
+                  <div class="feature-item">
+                    <i class="bi bi-check-circle"></i>
+                    <span>Computer Science & Engineering</span>
+                  </div>
+                  <div class="feature-item">
+                    <i class="bi bi-check-circle"></i>
+                    <span>Artificialintelligence & DataScience</span>
+                  </div>
+                  <div class="feature-item">
+                    <i class="bi bi-check-circle"></i>
+                    <span>Cybar Security</span>
+                    <div class="feature-item">
+                      <i class="bi bi-check-circle"></i>
+                      <span>Bio Medical Engineering</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Steps Item -->
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Work Process Section -->
+
+    <!-- Call To Action Section -->
+    <section id="call-to-action" class="call-to-action section dark-background">
+
+      <img src="imges/forback.jpg" alt="">
+
+      <div class="container">
+
+        <div class="row" data-aos="zoom-in" data-aos-delay="100">
+          <div class="col-xl-9 text-center text-xl-start">
+            <h3>Call To Action</h3>
+            <p>Join our vibrant campus and experience a peaceful learning environment with excellent facilities and safe
+              transportation. Take the next step toward your future—**apply now and become a part of our growing
+              community!..</p>
+          </div>
+          <div class="col-xl-3 cta-btn-container text-center">
+            <a class="cta-btn align-middle" href="#">Call To Action</a>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Call To Action Section -->
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Portfolio</h2>
+        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
+            <li data-filter="*" class="filter-active">All</li>
+            <li data-filter=".filter-app">infrastructure</li>
+            <li data-filter=".filter-product">Project</li>
+            <li data-filter=".filter-branding">Lab</li>
+          </ul><!-- End Portfolio Filters -->
+
+          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <img src="imges/abdulKalam-1.jpg" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>infrastructure 1</h4>
+                <p>Audio-Visual Equipment: Includes projectors, microphones, speakers, screens, and sometimes
+                  video-conferencing tools..</p>
+                <a href="assets/img/portfolio/portfolio-portrait-1.webp" title="App 1"
+                  data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <img src="imges/lab4.jpeg" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>Project 1</h4>
+                <p>The mechanical engineering students are currently in the workshop, which is a very active learning
+                  environment.</p>
+                <a href="assets/img/portfolio/portfolio-1.webp" title="Product 1"
+                  data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i
+                    class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <img src="imges/camisty.webp" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>Lab 1</h4>
+                <p>The Chemistry Lab is a dynamic, hands-on environment where students apply theoretical chemical
+                  concepts to real-world experiments. Equipped with essential glassware, chemicals, and instruments like
+                  the Bunsen burner and pipette</p>
+                <a href="assets/img/portfolio/portfolio-3.webp" title="Branding 1"
+                  data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i
+                    class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <img src="imges/lab-1.jpg" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>infrastructure2</h4>
+                <p>The Computer Lab serves as a vital technological hub, providing students with essential access to
+                  high-performance computers, specialized software, and fast internet connectivity. This environment
+                  supports various academic activities, including programming,</p>
+                <a href="assets/img/portfolio/portfolio-4.webp" title="App 2" data-gallery="portfolio-gallery-app"
+                  class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <img src="imges/lab5.webp" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>Project 2</h4>
+                <p>Civil Engineering is a professional discipline that deals with the design, construction, and
+                  maintenance of the physical and naturally built environment. This includes public works such as roads,
+                  bridges, canals, dams, airports, water and sewage systems, pipelines, and structural components of
+                  buildings.</p>
+                <a href="assets/img/portfolio/portfolio-portrait-2.webp" title="Product 2"
+                  data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i
+                    class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <img src="imges/lab6.jpg" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>Lab 2</h4>
+                <p>The Biomedical Lab is a specialized environment dedicated to the intersection of biology, medicine,
+                  and engineering, serving as a crucial facility for advanced healthcare research and practical
+                  applications.</p>
+                <a href="assets/img/portfolio/portfolio-portrait-3.webp" title="Branding 2"
+                  data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i
+                    class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <img src="imges/lib-3.jpg" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>infrastructure 3</h4>
+                <p>The Thermal Engineering Lab is where students gain hands-on experience with fundamental mechanical
+                  principles by operating various heat engines, such as the Internal Combustion (IC) engine test rigs
+                  visible in the facility.</p>
+                <a href="assets/img/portfolio/portfolio-7.webp" title="App 3" data-gallery="portfolio-gallery-app"
+                  class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <img src="imges/lab7jpg.webp" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>Project 3</h4>
+                <p>The National Service Scheme (NSS) unit of M.A.M. College of Engineering and Technology is actively
+                  promoting environmental stewardship through a campus plantation drive.</p>
+                <a href="assets/img/portfolio/portfolio-8.webp" title="Product 3"
+                  data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i
+                    class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <img src="imges/lab8.avif" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>Lab 3</h4>
+                <p>The Machine Shop provides essential hands-on training for engineering students, focusing on the
+                  fundamental principles of material removal and manufacturing processes. In this practical environment,
+                </p>
+                <a href="assets/img/portfolio/portfolio-9.webp" title="Branding 2"
+                  data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i
+                    class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+          </div><!-- End Portfolio Container -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Portfolio Section -->
+
+    <!-- Team Section -->
+    <section id="team" class="team section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Team</h2>
+        <p>College management plays a key role in ensuring smooth academic and administrative functioning.
+          They maintain quality education by supporting teachers and organizing proper curriculum plans.
+          Management also takes care of student welfare, safety, and campus discipline.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="team-member d-flex align-items-start">
+              <div class="pic"><img src="imges/pro1.jpeg" class="img-fluid" alt=""></div>
+              <div class="member-info">
+                <h4>Maluk Mohamed</h4>
+                <span>pt sir</span>
+                <p>Sports activities,Exercise and fitness training,Physical education classes (PE),Discipline during
+                  games.Coaching teams for,Promoting health and fitness among students competitions</p>
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""> <i class="bi bi-linkedin"></i> </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="team-member d-flex align-items-start">
+              <div class="pic"><img src="imges/pro2.jpg" class="img-fluid" alt=""></div>
+              <div class="member-info">
+                <h4>Ananthavalli</h4>
+                <span>office Incharge</span>
+                <p>A person who is responsible for managing an office or department in the absence of the main head, or
+                  as the appointed supervisor.</p>
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""> <i class="bi bi-linkedin"></i> </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="team-member d-flex align-items-start">
+              <div class="pic"><img src="imges/administration.jpg" class="img-fluid" alt=""></div>
+              <div class="member-info">
+                <h4>MOHAMED NIZAM</h4>
+                <span>EXECUTIVE CHAIRMAN</span>
+                <p>distinguished educationist and visionary leader with a deep commitment to nurturing future
+                  generations through inclusive and quality education.</p>
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""> <i class="bi bi-linkedin"></i> </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="team-member d-flex align-items-start">
+              <div class="pic"><img src="imges/pro3.jpg" class="img-fluid" alt=""></div>
+              <div class="member-info">
+                <h4>Paneer selvam</h4>
+                <span>principal</span>
+                <p>Principles guide decisions when emotions try to lead you astray.</p>
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""> <i class="bi bi-linkedin"></i> </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Team Section -->
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Placements Salary 2024</h2>
+        <p></p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+            <div class="pricing-item">
+              <h3>Highest Salary</h3>
+              <h4><sup>₹</sup>10<span> LPA</span></h4>
+              <ul>
+                <li><i class="bi bi-check"></i> <span>Engineering, MBA, IT, or Management students may get different
+                    packages.</span></li>
+                <li><i class="bi bi-check"></i> <span>Top-ranked colleges usually attract higher-paying
+                    companies.</span></li>
+                <li><i class="bi bi-check"></i> <span>The highest salary is the maximum package offered to a student
+                    during campus recruitment by companies visiting the college.</span></li>
+                <li class="na"><i class="bi bi-x"></i> <span>Programming, AI, finance, management, or specialized
+                    technical skills.</span></li>
+                <li class="na"><i class="bi bi-x"></i> <span>MNCs (multinational corporations) often offer the highest
+                    packages.</span></li>
+              </ul>
+              <!-- <a href="#" class="buy-btn">Buy Now</a> -->
+            </div>
+          </div><!-- End Pricing Item -->
+
+          <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+            <div class="pricing-item featured">
+              <h3>Average Salary</h3>
+              <h4><sup>₹</sup>5<span>LPA</span></h4>
+              <ul>
+                <li><i class="bi bi-check"></i> <span>For many engineering graduates, the average starting package after
+                    campus placement tends to be around ₹4-6 lakhs per annum (LPA).</span></li>
+                <li><i class="bi bi-check"></i> <span>For good but non-premium colleges, average salaries often fall in
+                    the ₹6-10 LPA range, depending on branch and demand.</span></li>
+                <li><i class="bi bi-check"></i> <span>In top-tier institutions (especially for technology or high-demand
+                    streams), average or median packages are higher — often ₹15-17 LPA or more</span></li>
+                <!-- <li><i class="bi bi-check"></i> <span></span></li> -->
+                <!-- <li><i class="bi bi-check"></i> <span></span></li> -->
+              </ul>
+              <!-- <a href="#" class="buy-btn">Buy Now</a> -->
+            </div>
+          </div><!-- End Pricing Item -->
+
+          <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="300">
+            <div class="pricing-item">
+              <h3>Placement</h3>
+              <h4><sup>₹</sup>100%<span></span></h4>
+              <ul>
+                <li><i class="bi bi-check"></i> <span>College placement is the process where companies visit a college
+                    to recruit students for jobs</span></li>
+                <li><i class="bi bi-check"></i> <span>Students usually need to meet academic criteria and attend
+                    pre-placement training.</span></li>
+                <li><i class="bi bi-check"></i> <span>It includes aptitude tests, group discussions, technical
+                    interviews, and HR interviews.</span></li>
+                <li><i class="bi bi-check"></i> <span>Placements help students start their careers, gain industry
+                    exposure, and secure employment before graduation.</span></li>
+                <li><i class="bi bi-check"></i> <span>Companies offer different packages — highest, average, and lowest
+                    salaries are usually reported.</span></li>
+              </ul>
+              <!-- <a href="#" class="buy-btn">Buy Now</a> -->
+            </div>
+          </div><!-- End Pricing Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Pricing Section -->
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Placements</h2>
+        <p>Tata Consultancy Services (TCS),Infosys,Wipro,HCL Technologies,Tech Mahindra company Placements .... </p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="imges/download1.jpeg.jpg" class="testimonial-img" alt="">
+                <h3>Arun kumar</h3>
+                <h4>ECE</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>ECE (Electronics and Communication Engineering) is a branch of engineering that focuses on
+                    electronic devices, circuits, and communication systems. It involves studying how signals are
+                    generated, transmitted, and received through technologies like antennas, satellites, and networks.
+                    ECE engineers work with embedded systems, robotics, telecommunications, and modern technologies such
+                    as IoT and VLSI.
+                  </span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="imges/download2.jpeg" class="testimonial-img" alt="">
+                <h3>priya</h3>
+                <h4>ECE</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>ECE (Electronics and Communication Engineering) is a branch of engineering that focuses on
+                    electronic devices, circuits, and communication systems. It involves studying how signals are
+                    generated, transmitted, and received through technologies like antennas, satellites, and networks.
+                    ECE engineers work with embedded systems, robotics, telecommunications, and modern technologies such
+                    as IoT and VLSI.
+                    .</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="imges/download4.jpeg.jpg" class="testimonial-img" alt="">
+                <h3>MD.Arsath ali</h3>
+                <h4>CSE</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>CSE (Computer Science and Engineering) is a field of study that focuses on how computers work
+                    and how to build software and systems. It includes learning programming, algorithms, data
+                    structures, computer networks, databases, and new technologies like AI and machine learning. CSE
+                    teaches students to solve problems using computers and prepares them for careers such as software
+                    developer, data scientist, or cybersecurity engineer.
+                  </span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="imges/download3.jpeg" class="testimonial-img" alt="">
+                <h3>stefy</h3>
+                <h4>EEE</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>EEE (Electrical and Electronics Engineering) is a branch of engineering that deals with the
+                    study of electricity, electronics, and electromagnetism. It focuses on designing, developing, and
+                    maintaining electrical systems, including power generation, transmission, and distribution. EEE
+                    engineers work with motors, circuits, power plants, renewable energy systems, and automation
+                    technologies.
+                    .</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="imges/download5.jpeg" class="testimonial-img" alt="">
+                <h3>John</h3>
+                <h4>MECH</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Mechanical Engineering (MECH) is a branch of engineering that focuses on the design,
+                    manufacturing, and operation of machines and mechanical systems. It involves studying concepts like
+                    mechanics, thermodynamics, materials, and energy. Mechanical engineers work on engines, vehicles,
+                    machines, robotics, and industrial equipment, making it one of the broadest and most versatile
+                    engineering fields.
+                  </span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section><!-- /Testimonials Section -->
+
+    <!-- Faq 2 Section -->
+    <section id="faq-2" class="faq-2 section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Frequently Asked Questions(FAQ) for College, with proper</h2>
+        <p>College is a higher-education institution where students continue their studies after completing school to
+          gain advanced knowledge and professional skills. It offers various programs, including diplomas, associate
+          degrees, and bachelor's degrees, with students choosing a major based on their interests and career goals.
+          College life includes attending classes, completing assignments, participating in exams, and engaging in
+          extracurricular activities such as sports, clubs, cultural events, and leadership programs. Students also
+          receive support through academic advising, counseling, libraries, and career services. Overall, college helps
+          students grow academically, socially, and personally, preparing them for future jobs and life opportunities.
+        </p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row justify-content-center">
+
+          <div class="col-lg-10">
+
+            <div class="faq-container">
+
+              <div class="faq-item faq-active" data-aos="fade-up" data-aos-delay="200">
+                <i class="faq-icon bi bi-question-circle"></i>
+                <h3>What is a college?</h3>
+                <div class="faq-content">
+                  <p>A college is an educational institution that offers higher-education programs such as associate
+                    degrees, bachelor's degrees, diplomas, and certificates..</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                <i class="faq-icon bi bi-question-circle"></i>
+                <h3>What is the difference between college and university?</h3>
+                <div class="faq-content">
+                  <p>University offers undergraduate, graduate (masters, PhD), and sometimes professional
+                    programs,College usually offers undergraduate programs only..</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+                <i class="faq-icon bi bi-question-circle"></i>
+                <h3>What is academic probation?</h3>
+                <div class="faq-content">
+                  <p>If a student 's GPA falls below the minimum requirement, they may be placed on academic probation,
+                    which serves as a warning to improve performance.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item" data-aos="fade-up" data-aos-delay="500">
+                <i class="faq-icon bi bi-question-circle"></i>
+                <h3>What is a placement test?</h3>
+                <div class="faq-content">
+                  <p>some colleges require tests in subjects such as math or English to determine the appropriate course
+                    level.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item" data-aos="fade-up" data-aos-delay="600">
+                <i class="faq-icon bi bi-question-circle"></i>
+                <h3>What extracurricular activities are available?</h3>
+                <div class="faq-content">
+                  <p>Extracurricular activities in college include a wide range of options such as sports teams,
+                    cultural and hobby clubs, student government, debate and literary societies, music and drama groups,
+                    volunteer and community service programs, academic clubs related to specific majors, and special
+                    interest groups like photography, robotics, or coding. These activities help students build skills,
+                    make friends, explore interests, and enhance their overall college experience.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Faq 2 Section -->
+
+    <!-- Subscribe Section -->
+    <section id="subscribe" class="subscribe section">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row gy-4 justify-content-between align-items-center">
+          <div class="col-lg-6">
+            <div class="cta-content" data-aos="fade-up" data-aos-delay="200">
+              <h2>Subscribe to our newsletter</h2>
+              <p>Stay updated with the latest news, events, and announcements from our college! Subscribe to our
+                newsletter and never miss important updates, campus activities, and helpful resources for students..</p>
+              <form action="forms/newsletter.php" method="post" class="php-email-form cta-form" data-aos="fade-up"
+                data-aos-delay="300">
+                <div class="input-group mb-3">
+                  <input type="email" class="form-control" placeholder="Email address..." aria-label="Email address"
+                    aria-describedby="button-subscribe">
+                  <button class="btn btn-primary" type="submit" id="button-subscribe">Subscribe</button>
+                </div>
+                <div class="loading">Loading</div>
+                <div class="error-message"></div>
+                <div class="sent-message">Your subscription request has been sent. Thank you!</div>
+              </form>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="cta-image" data-aos="zoom-out" data-aos-delay="200">
+              <img src="assets/img/cta/cta-1.webp" alt="" class="img-fluid">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- /Subscribe Section -->
+
+    <!-- Recent Blog Postst Section -->
+    <section id="recent-blog-postst" class="recent-blog-postst section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Recent Blog Posts</h2>
+        <p>Recaps of major events like the Aveda Congress, where stylists showcase new artistic techniques.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-5">
+
+          <div class="col-xl-4 col-md-6">
+            <div class="post-item position-relative h-100" data-aos="fade-up" data-aos-delay="100">
+
+              <div class="post-img position-relative overflow-hidden">
+                <img src="imges/computer.avif" class="img-fluid" alt="">
+                <span class="post-date">December 12</span>
+              </div>
+
+              <div class="post-content d-flex flex-column">
+
+                <h3 class="post-title">Computer Science and Engineering Lab (CSE)</h3>
+
+                <div class="meta d-flex align-items-center">
+                  <div class="d-flex align-items-center">
+                    <i class="bi bi-person"></i> <span class="ps-2">Arun kumar</span>
+                  </div>
+                  <span class="px-3 text-black-50">/</span>
+                  <div class="d-flex align-items-center">
+                    <i class="bi bi-folder2"></i> <span class="ps-2">Politics</span>
+                  </div>
+                </div>
+
+                <hr>
+
+                <a href="blog-details.html" class="readmore stretched-link"><span>Read More</span><i
+                    class="bi bi-arrow-right"></i></a>
+
+              </div>
+
+            </div>
+          </div><!-- End post item -->
+
+          <div class="col-xl-4 col-md-6">
+            <div class="post-item position-relative h-100" data-aos="fade-up" data-aos-delay="200">
+
+              <div class="post-img position-relative overflow-hidden">
+                <img src="imges/lib-3.jpg" class="img-fluid" alt="">
+                <span class="post-date">July 17</span>
+              </div>
+
+              <div class="post-content d-flex flex-column">
+
+                <h3 class="post-title">Aisle of Knowledge in the Library </h3>
+
+                <div class="meta d-flex align-items-center">
+                  <div class="d-flex align-items-center">
+                    <i class="bi bi-person"></i> <span class="ps-2">Aswin</span>
+                  </div>
+                  <span class="px-3 text-black-50">/</span>
+                  <div class="d-flex align-items-center">
+                    <i class="bi bi-folder2"></i> <span class="ps-2"> Library</span>
+                  </div>
+                </div>
+
+                <hr>
+
+                <a href="blog-details.html" class="readmore stretched-link"><span>Read More</span><i
+                    class="bi bi-arrow-right"></i></a>
+
+              </div>
+
+            </div>
+          </div><!-- End post item -->
+
+          <div class="col-xl-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="post-item position-relative h-100">
+
+              <div class="post-img position-relative overflow-hidden">
+                <img src="imges/Sports.jpg" class="img-fluid" alt="">
+                <span class="post-date">September 05</span>
+              </div>
+
+              <div class="post-content d-flex flex-column">
+
+                <h3 class="post-title">Students Playing Volleyball Outdoors</h3>
+
+                <div class="meta d-flex align-items-center">
+                  <div class="d-flex align-items-center">
+                    <i class="bi bi-person"></i> <span class="ps-2">Siva kumar</span>
+                  </div>
+                  <span class="px-3 text-black-50">/</span>
+                  <div class="d-flex align-items-center">
+                    <i class="bi bi-folder2"></i> <span class="ps-2">Sports</span>
+                  </div>
+                </div>
+
+                <hr>
+
+                <a href="blog-details.html" class="readmore stretched-link"><span>Read More</span><i
+                    class="bi bi-arrow-right"></i></a>
+
+              </div>
+
+            </div>
+          </div><!-- End post item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Recent Blog Postst Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-5">
+
+            <div class="info-wrap">
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
+                <i class="bi bi-geo-alt flex-shrink-0"></i>
+                <div>
+                  <h3>Address</h3>
+                  <p>M.A.M. College of Engineering, Trichy - Chennai Trunk Road, Siruganur, Tiruchirappalli - 621 105,
+                    Tamil Nadu, India.</p>
+                </div>
+              </div><!-- End Info Item -->
+
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+                <i class="bi bi-telephone flex-shrink-0"></i>
+                <div>
+                  <h3>Call Us</h3>
+                  <p>+91 7305092313 , 9952522022,</p>
+                </div>
+              </div><!-- End Info Item -->
+
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+                <i class="bi bi-envelope flex-shrink-0"></i>
+                <div>
+                  <h3>Email Us</h3>
+                  <p>secretary@mamce.org</p>
+                </div>
+              </div><!-- End Info Item -->
+
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7838.997294923966!2d78.5988447883667!3d10.773068573631482!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bab1a4ee002bcf9%3A0xa208070d38331937!2sM.A.M.%20College%20of%20Engineering!5e0!3m2!1sen!2sin!4v1764653790403!5m2!1sen!2sin"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up"
+              data-aos-delay="200">
+              <div class="row gy-4">
+
+                <div class="col-md-6">
+                  <label for="name-field" class="pb-2">Your Name</label>
+                  <input type="text" name="name" id="name-field" class="form-control" required="">
+                </div>
+
+                <div class="col-md-6">
+                  <label for="email-field" class="pb-2">Your Email</label>
+                  <input type="email" class="form-control" name="email" id="email-field" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <label for="subject-field" class="pb-2">Subject</label>
+                  <input type="text" class="form-control" name="subject" id="subject-field" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <label for="message-field" class="pb-2">Message</label>
+                  <textarea class="form-control" name="message" rows="10" id="message-field" required=""></textarea>
+                </div>
+
+                <div class="col-md-12 text-center">
+                  <div class="loading">Loading</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">Your message has been sent. Thank you!</div>
+
+                  <button type="submit">Send Message</button>
+                </div>
+
+              </div>
+            </form>
+          </div><!-- End Contact Form -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer">
+
+    <div class="footer-newsletter">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-6">
+            <h4>Join Our Newsletter</h4>
+            <p>which I interpreted as a short, catchy phrase you could put on a visual collage or graphic to encourage
+              people to subscribe. The goal is to grab attention in just a few words, since long text doesn’t work well
+              on images.!</p>
+            <form action="forms/newsletter.php" method="post" class="php-email-form">
+              <div class="newsletter-form"><input type="email" name="email"><input type="submit" value="Subscribe">
+              </div>
+              <div class="loading">Loading</div>
+              <div class="error-message"></div>
+              <div class="sent-message">Your subscription request has been sent. Thank you!</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="d-flex align-items-center">
+            <span class="sitename">M.A.M. College of Engineering</span>
+          </a>
+          <div class="footer-contact pt-3">
+            <p>Trichy - Chennai Trunk Road, Siruganur,</p>
+            <p>Tiruchirappalli - 621 105, Tamil Nadu, India.</p>
+            <p class="mt-3"><strong>Phone:</strong> <span>+91  7305092313 , 9952522022,</span></p>
+            <p><strong>Email:</strong> <span>secretary@mamce.org</span></p>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Home</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">About us</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Services</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Terms of service</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>UG COURSES OFFERED</h4>
+          <ul>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Civil Engineering</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Computer Science and Engineering</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Electrical & Electronics</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Electronics and Communication</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Electronics and Instrumentation</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Artificial Intelligence and Data Science</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12">
+          <h4>Follow Us</h4>
+          <p>Cras fermentum odio eu feugiat lide par naso tierra videa magna derita valies</p>
+          <div class="social-links d-flex">
+            <a href=""><i class="bi bi-twitter-x"></i></a>
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span>M.A.M. College of Engineering <strong class="px-1 sitename"></strong> <span>All Rights Reserved</span></p>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you've purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
